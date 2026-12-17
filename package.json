@@ -2,6 +2,8 @@
   "name": "avitoparser-personal",
   "version": "1.0.0",
   "private": true,
+  "author": "Raqsgg",
+  "license": "AGPL-3.0-or-later",
   "description": "High-speed single-user Avito monitor on TypeScript, node:sqlite, Zen Browser BiDi, and Telegram.",
   "type": "module",
   "scripts": {

@@ -82,3 +82,7 @@ npm run typecheck
 npm run build
 npm test
 ```
+
+## License
+
+GNU AGPLv3, see [LICENSE](LICENSE). Copyright (c) 2026 Raqsgg.

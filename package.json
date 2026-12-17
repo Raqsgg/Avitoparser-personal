@@ -1,0 +1,22 @@
+{
+  "name": "avitoparser-personal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "High-speed single-user Avito monitor on TypeScript, node:sqlite, Zen Browser BiDi, and Telegram.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:tests": "tsc -p tsconfig.test.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build:tests && node --test dist-test/tests/*.test.js",
+    "check": "npm run build && node --env-file-if-exists=.env dist/cli.js check",
+    "start": "npm run build && node --env-file-if-exists=.env dist/cli.js run"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}

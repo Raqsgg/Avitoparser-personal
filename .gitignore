@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.sqlite3-*
+*.log
+node_modules/
+dist/
+dist-test/
+data/
+logs/
+*.tsbuildinfo
